@@ -1,0 +1,25 @@
+{
+  "name": "waqt-watch-store",
+  "version": "1.0.0",
+  "private": true,
+  "description": "WAQT watch ecommerce store with Express, MySQL and static HTML frontend",
+  "main": "api/index.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "node --watch backend/server.js",
+    "check": "node --check backend/server.js && node --check backend/db.js && node --check backend/routes.js && node --check public/app.js && node --check public/admin.js",
+    "create-admin": "node backend/create-admin.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "mysql2": "^3.14.0",
+    "serverless-http": "^3.2.0"
+  }
+}
